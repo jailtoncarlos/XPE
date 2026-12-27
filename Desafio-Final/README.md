@@ -12,6 +12,7 @@ Integração do Kafka com uma database (postgresql) usando *kafka connect* e ent
 - Docker
 - docker-compose
 - Uma conta AWS free tier
+- AWS CLI
 - Comando jq
 
 ## 2 - Intalar o comando `jq`
